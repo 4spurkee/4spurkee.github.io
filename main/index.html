@@ -1,1 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f8">
+  <meta name="description" content="The personal website of Asparkee — projects, links and things worth sharing.">
+  <title>Asparkee — Personal website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/config.js" defer></script>
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Asparkee home">
+      <span class="wordmark-symbol">a<span>.</span></span>
+      <span class="wordmark-name" id="brandName">asparkee</span>
+    </a>
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="nav-item is-active" href="index.html" aria-current="page">Home</a>
+      <a class="nav-item" href="projects.html">Projects</a>
+      <a class="nav-login" href="login.html">Log in <span class="arrow">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-main">
+        <div class="eyebrow"><span class="eyebrow-pulse"></span><span id="eyebrowText">A PERSONAL SPACE ON THE INTERNET</span><span class="eyebrow-rule"></span><span class="eyebrow-code">01 / 03</span></div>
+        <h1 id="heroTitle">A little bit<br>of <span class="serif-accent">everything</span><span class="title-dot">.</span></h1>
+        <p class="hero-subtitle" id="headline">Hey, I'm <strong>Asparkee</strong> — I make things, explore ideas, and leave a little corner of the internet for them.</p>
+        <div class="hero-ctas">
+          <a class="button button-dark" href="projects.html"><span>Explore projects</span><span class="button-arrow">↗</span></a>
+          <a class="quiet-link" href="#about">A little about me <span>↓</span></a>
+        </div>
+        <div class="hero-footnote"><span class="footnote-line"></span><span id="statusText">Currently building something new</span></div>
+      </div>
+
+      <aside class="identity-card" aria-label="Profile card">
+        <div class="identity-card-top"><span>THE PERSON BEHIND THE PIXELS</span><span class="card-index">№ 001</span></div>
+        <div class="portrait-stage">
+          <div class="portrait-orbit orbit-one"></div>
+          <div class="portrait-orbit orbit-two"></div>
+          <div class="portrait-aura"></div>
+          <div class="portrait-frame">
+            <img id="avatarImage" class="portrait-image" alt="Profile picture" hidden>
+            <div id="avatarFallback" class="portrait-fallback" aria-label="Profile picture placeholder">A<span>.</span></div>
+          </div>
+          <span class="portrait-stamp">EST.<br><b>NOW</b></span>
+          <span class="portrait-star star-one">✳</span>
+          <span class="portrait-star star-two">✳</span>
+        </div>
+        <div class="identity-card-bottom">
+          <div><div class="identity-name" id="cardName">Asparkee</div><div class="identity-handle" id="handle">@asparkee</div></div>
+          <div class="identity-status"><span class="status-dot"></span><span id="statusLabel">Creating</span></div>
+        </div>
+        <div class="identity-card-indexline"><span>INDEPENDENTLY CURIOUS</span><span>ONLINE · INDEPENDENT</span></div>
+      </aside>
+    </section>
+
+    <div class="marquee-band" aria-label="Interests">
+      <div class="marquee-track"><span>WEB PROJECTS</span><i>✳</i><span>IDEAS & EXPERIMENTS</span><i>✳</i><span>LANGUAGE & DESIGN</span><i>✳</i><span>WEB PROJECTS</span><i>✳</i><span>IDEAS & EXPERIMENTS</span><i>✳</i><span>LANGUAGE & DESIGN</span><i>✳</i></div>
+    </div>
+
+    <section class="about-section wrap" id="about">
+      <div class="section-heading"><span class="section-index">01 — ABOUT</span><span class="section-caption">A FEW WORDS, NOT A WHOLE ESSAY</span></div>
+      <div class="about-layout">
+        <h2 id="aboutTitle">Curious by default.<br><span class="muted-title">Making things along the way.</span></h2>
+        <div class="about-copy"><p id="aboutText">I like building websites, experimenting with ideas, and turning small curiosities into projects. This site is my home base — a place to share what I'm working on and collect the things I make.</p><div class="about-signature"><span class="signature-mark">a.</span><span>THAT'S THE SHORT VERSION</span></div></div>
+      </div>
+    </section>
+
+    <section class="connect-section wrap">
+      <div class="connect-intro"><div class="section-index">02 — ELSEWHERE</div><h2>Find me<br><span class="serif-accent">around.</span></h2><p>A few other places where I post, build, or hang out.</p></div>
+      <div class="social-panel"><div class="social-panel-head"><span>PLACES TO FIND ME</span><span class="panel-counter" id="linkCount">00 LINKS</span></div><div class="social-list" id="socialList"><div class="empty-links"><span class="empty-plus">+</span><span>Links will appear here.</span><span class="empty-note">Add them through the site admin.</span></div></div></div>
+    </section>
+
+    <section class="projects-callout wrap">
+      <div class="callout-glow" aria-hidden="true"></div>
+      <div class="callout-content"><div class="section-index">03 — SELECTED WORK</div><h2>Things I've<br><em>put into the world.</em></h2><p>Experiments, useful little tools, and projects that started with a question.</p></div>
+      <a class="callout-link" href="projects.html" aria-label="See all projects"><span>VIEW PROJECTS</span><b>↗</b></a>
+      <span class="callout-watermark" aria-hidden="true">03</span>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="footer-mark" href="index.html">a<span>.</span></a>
+    <span class="footer-copy">A small corner of the internet.<br><span>Made with curiosity.</span></span>
+    <span class="footer-sync" id="syncIndicator"><i></i><span id="syncText">Preview content</span></span>
+    <span class="footer-year">© <span id="yearNow"></span></span>
+  </footer>
+</body>
+</html>
 
